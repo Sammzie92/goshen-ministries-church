@@ -1,5 +1,3 @@
-> **Retired website:** The homepage now announces the upcoming Goshen website. Former HTML pages redirect to that announcement. Earlier site content remains available in Git history.
-
 # Goshen Ministries Website
 
 Welcome to the Goshen Ministries Website repository! This website serves as an online platform for Goshen Ministries, located in Richmond, VA. It provides various features and functionalities to engage with the church's activities and services.
